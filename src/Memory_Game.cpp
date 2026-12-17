@@ -137,16 +137,14 @@ namespace mem {
         return bgf::Move<char>(x, y, player.get_symbol());
     }
 
-} 
+    // ============================ play_game ============================
+    void play_game() {
+        auto ui = std::make_shared<MemoryConsoleUI>();
+        auto board = std::make_shared<MemoryBoard>();
+        auto players = ui->setup_players();
 
-// ============================ main ============================
-int main() {
-    auto ui = std::make_shared<mem::MemoryConsoleUI>();
-    auto board = std::make_shared<mem::MemoryBoard>();
-    auto players = ui->setup_players();
+        bgf::GameEngine<char> engine(board, players, ui);
+        engine.run();
+    }
 
-    bgf::GameEngine<char> engine(board, players, ui);
-    engine.run();
-
-    return 0;
 }

@@ -29,4 +29,7 @@ namespace mem {
         std::shared_ptr<bgf::Player<char>> create_player(std::string label, char symbol);
     };
 
-} 
+    // Runs one full game
+    void play_game();
+
+}

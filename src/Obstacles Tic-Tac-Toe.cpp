@@ -182,10 +182,4 @@ namespace obs {
         engine.run();
     }
 
-} 
-
-// ============================ main ============================
-int main() {
-    obs::play_game();
-    return 0;
 }

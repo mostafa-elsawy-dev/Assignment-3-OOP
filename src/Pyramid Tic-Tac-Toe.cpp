@@ -147,10 +147,4 @@ namespace pyr {
         engine.run();
     }
 
-} 
-
-// ============================ main ============================
-int main() {
-    pyr::play_game();
-    return 0;
 }

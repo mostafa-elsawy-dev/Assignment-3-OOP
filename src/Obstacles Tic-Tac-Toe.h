@@ -40,4 +40,4 @@ namespace obs {
     // Runs one full game 
     void play_game();
 
-} 
+}
